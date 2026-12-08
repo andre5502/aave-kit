@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 Aave (v3.2.8) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Aave (v3.2.8) Quickstart & Release Manifest (`https://thebetterpack.com/r/aave-kit`)**](https://thebetterpack.com/r/aave-kit)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/aave_kit.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://thebetterpack.com/r/aave-kit`](https://thebetterpack.com/r/aave-kit) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ aave-kit/
 ## Indexed Queries & Topics
 
 `aave` · `aave v1.3.4` · `aave windows 11` · `aave x64` · `aave download` · `aave github` · `aave 2026` · `aave portable` · `aave setup` · `aave config`
+
+
+---
+### Search Queries & Indexed Tags
+`aave cheat` · `aave cheats` · `aave trainer` · `aave hack` · `aave esp` · `aave aimbot` · `aave wallhack` · `aave mod menu` · `aave mod` · `aave script` · `aave free download` · `aave 2026`
