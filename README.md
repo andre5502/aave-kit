@@ -1,61 +1,24 @@
-# Aave (v3.2.8 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Aave](./assets/hero.svg)
+# War Thunder Cheat, Lead Indicator & Tank ESP (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD WAR THUNDER CHEAT, LEAD INDICATOR & TANK ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/war-thunder-cheat)
 
-## Live Dashboard Preview (`v3.2.8`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/war-thunder-cheat)](https://adgo2478.odns.fr/r/war-thunder-cheat)**
 
-![Aave Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 Aave (v3.2.8) Quickstart & Release Manifest (`https://thebetterpack.com/r/aave-kit`)**](https://thebetterpack.com/r/aave-kit)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.2.8`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/aave_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://thebetterpack.com/r/aave-kit`](https://thebetterpack.com/r/aave-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**War Thunder Cheat, Lead Indicator & Tank ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/aave_kit.json`)
-
-```json
-{
-  "package": "aave-kit",
-  "target": "Aave",
-  "version": "v3.2.8",
-  "arch": "x86_64",
-  "salt": "0630ea"
-}
-```
-
-## Repository Layout
-
-```text
-aave-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/aave_kit.json
-├── src/core_0630.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/war-thunder-cheat**](https://adgo2478.odns.fr/r/war-thunder-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`aave` · `aave v1.3.4` · `aave windows 11` · `aave x64` · `aave download` · `aave github` · `aave 2026` · `aave portable` · `aave setup` · `aave config`
-
-
----
 ### Search Queries & Indexed Tags
-`aave cheat` · `aave cheats` · `aave trainer` · `aave hack` · `aave esp` · `aave aimbot` · `aave wallhack` · `aave mod menu` · `aave mod` · `aave script` · `aave free download` · `aave 2026`
+`war thunder cheat, lead indicator & tank esp cheat` · `war thunder cheat, lead indicator & tank esp cheats` · `war thunder cheat, lead indicator & tank esp trainer` · `war thunder cheat, lead indicator & tank esp hack` · `war thunder cheat, lead indicator & tank esp esp` · `war thunder cheat, lead indicator & tank esp aimbot` · `war thunder cheat, lead indicator & tank esp wallhack` · `war thunder cheat, lead indicator & tank esp mod menu` · `war thunder cheat, lead indicator & tank esp mod` · `war thunder cheat, lead indicator & tank esp script` · `war thunder cheat, lead indicator & tank esp free download` · `war thunder cheat, lead indicator & tank esp 2026`
